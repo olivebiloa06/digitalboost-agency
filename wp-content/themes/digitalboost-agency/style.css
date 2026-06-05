@@ -1,0 +1,43 @@
+/*
+Theme Name: DigitalBoost Agency
+Theme URI: http://localhost
+Author: Olive
+Author URI: http://localhost
+Description: Site vitrine WordPress pour une agence digitale
+Version: 1.0
+License: GNU General Public License v2 or later
+Text Domain: digitalboost-agency
+*/
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+  --primary:#2563eb;
+  --secondary:#0f172a;
+  --accent:#f59e0b;
+  --light:#f8fafc;
+  --muted:#64748b;
+  --white:#ffffff;
+  --border:#e2e8f0;
+  --radius:18px;
+  --shadow:0 18px 40px rgba(15,23,42,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--secondary);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;height:auto}
+.container{width:min(1120px,92%);margin:auto}.section{padding:80px 0}.section-light{background:var(--light)}
+.btn{display:inline-block;background:var(--primary);color:#fff;padding:14px 22px;border-radius:999px;font-weight:700;border:0;cursor:pointer}.btn:hover{opacity:.9}.btn-outline{background:#fff;color:var(--primary);border:1px solid var(--primary)}
+.site-header{position:sticky;top:0;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);z-index:100}.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}.logo{font-size:24px;font-weight:900;color:var(--primary)}.logo span{color:var(--accent)}
+.menu{display:flex;gap:22px;align-items:center;list-style:none;margin:0;padding:0}.menu a{font-weight:600;color:var(--secondary)}.menu a:hover{color:var(--primary)}
+.hero{background:linear-gradient(135deg,#eff6ff 0%,#fff 55%,#fffbeb 100%);padding:90px 0}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:center}.hero h1{font-size:56px;line-height:1.05;margin:0 0 22px}.hero p{font-size:19px;color:var(--muted);margin-bottom:28px}.hero-card{background:#fff;border:1px solid var(--border);border-radius:28px;padding:28px;box-shadow:var(--shadow)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}.stat{background:var(--light);border-radius:var(--radius);padding:18px;text-align:center}.stat strong{display:block;font-size:26px;color:var(--primary)}
+.section-title{text-align:center;max-width:760px;margin:0 auto 42px}.section-title h2{font-size:38px;margin:0 0 12px}.section-title p{color:var(--muted);margin:0}.grid{display:grid;gap:24px}.grid-3{grid-template-columns:repeat(3,1fr)}.grid-4{grid-template-columns:repeat(4,1fr)}.card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}.card h3{margin-top:0}.price{font-size:22px;font-weight:900;color:var(--primary)}.tag{display:inline-block;background:#e0ecff;color:#1d4ed8;padding:6px 10px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:12px}.portfolio-card{overflow:hidden;padding:0}.portfolio-img{height:180px;background:linear-gradient(135deg,#2563eb,#f59e0b)}.portfolio-card .content{padding:24px}.testimonial{font-style:italic;color:var(--muted)}
+.cta{background:var(--secondary);color:#fff;border-radius:28px;padding:48px;text-align:center}.cta p{color:#cbd5e1}.page-hero{background:var(--light);padding:70px 0;text-align:center}.page-hero h1{font-size:44px;margin:0 0 12px}.page-hero p{color:var(--muted);max-width:760px;margin:auto}.faq-item{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:22px;margin-bottom:16px}.faq-item h3{margin:0 0 8px}
+.form-box{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}input,textarea,select{width:100%;padding:14px 16px;border:1px solid var(--border);border-radius:12px;margin-bottom:14px;font:inherit}textarea{min-height:140px}.site-footer{background:#0f172a;color:#e2e8f0;padding:50px 0 22px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}.footer-bottom{border-top:1px solid #334155;margin-top:30px;padding-top:18px;color:#94a3b8;font-size:14px}.post-list article{border-bottom:1px solid var(--border);padding:24px 0}.post-list h2{margin:0 0 8px}
+@media(max-width:900px){.hero-grid,.footer-grid{grid-template-columns:1fr}.grid-3,.grid-4{grid-template-columns:1fr 1fr}.hero h1{font-size:42px}.menu{display:none}.form-row{grid-template-columns:1fr}}
+@media(max-width:600px){.grid-3,.grid-4,.stats{grid-template-columns:1fr}.hero h1{font-size:34px}.section{padding:55px 0}}
+.grid-2{grid-template-columns:1fr 1fr}
+@media(max-width:900px){.grid-2{grid-template-columns:1fr}}
