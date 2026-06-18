@@ -1,8 +1,32 @@
 <?php get_header(); ?>
-<section class="page-hero"><div class="container"><h1>Témoignages</h1><p>Ce que nos clients pensent de notre accompagnement.</p></div></section>
-<section class="section"><div class="container grid grid-3">
-<div class="card"><p class="testimonial">“Une équipe sérieuse, à l’écoute et très pédagogique.”</p><strong>Sarah — Restaurant</strong></div>
-<div class="card"><p class="testimonial">“Mon site est plus clair et mes prospects comprennent mieux mon offre.”</p><strong>Karim — Coach</strong></div>
-<div class="card"><p class="testimonial">“J’ai apprécié la méthode : cadrage, contenu, SEO et livraison.”</p><strong>Julie — PME</strong></div>
-</div></section>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="tag">Témoignages</span>
+    <h1>Ce que disent nos clients</h1>
+    <p>Des retours qui montrent l’impact de nos accompagnements digitaux.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid-3">
+
+    <div class="card">
+      <p class="testimonial">“DigitalBoost a créé un site clair et professionnel pour mon restaurant.”</p>
+      <strong>Sarah — Restauratrice</strong>
+    </div>
+
+    <div class="card">
+      <p class="testimonial">“Grâce au travail SEO, mon activité est devenue plus visible en ligne.”</p>
+      <strong>Marc — Coach sportif</strong>
+    </div>
+
+    <div class="card">
+      <p class="testimonial">“L’agence m’a accompagnée avec sérieux et pédagogie.”</p>
+      <strong>Nadia — Indépendante</strong>
+    </div>
+
+  </div>
+</section>
+
 <?php get_footer(); ?>

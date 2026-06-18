@@ -1,0 +1,26 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Enabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "sshOptions": {
+                "port": 22,
+                "host": "localhost",
+                "username": "root",
+                "password": "root"
+            },
+            "driver": "MySQL",
+            "name": "agence_digitale_db",
+            "database": "local",
+            "username": "root",
+            "password": "",
+            "connectionTimeout": 15
+        }
+    ]
+}
